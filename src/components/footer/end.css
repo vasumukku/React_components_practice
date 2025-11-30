@@ -1,0 +1,40 @@
+.main-heading-Explore{
+    margin-left: 5%;
+}
+.options-card{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+   
+    background-color: #fff;
+    margin-left: 5%;
+    margin-right: 20%;
+    margin-bottom: 10px;
+    padding: 10px 20px 10px 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.options-card:hover{
+    box-shadow: 0 10px 8px rgba(0, 0, 0, 0.2);
+    transition: box-shadow 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.text-style{
+    font-size: 20px;
+    /* font-weight: bold; */
+}
+.v-icon{
+    font-size: 20px;
+}
+.footer-last{
+    margin-top: 20px;
+    padding: 5px;
+    text-align: center;
+    /* background-color: black; */
+    width: 100%;
+    color: #000000;
+}

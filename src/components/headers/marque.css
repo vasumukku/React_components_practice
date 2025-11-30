@@ -1,0 +1,32 @@
+.foodbannerdiv{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.foodbanner{
+    width: 40%;
+    height: auto;
+    margin: 0px 5px 5px 5px;
+    border-radius: 50%;
+}
+
+.foodbannercoffe{
+    width: 60%;
+    height: auto;
+    margin: 0px 5px 5px 5px;
+    border-radius: 50%;
+}
+.foodbanneritems{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.food-item-name{
+    font-size: 18px;
+    font-weight: bold;
+    margin: 5px 0px;
+}
+
